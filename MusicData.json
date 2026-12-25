@@ -321,6 +321,14 @@
             "tags": ["Battle", "Boss"]
         },
         {
+            "fileName": "Skyclad Observatory.mp3",
+            "coverFileName": "Generic_Album_Drab.png",
+            "title": "Skyclad Observatory",
+            "artist": "Vespidia",
+            "description": "Magical tower / library",
+            "tags": ["Area"]
+        },
+        {
             "fileName": "Sleeping Tumbleweeds.ogg",
             "coverFileName": "",
             "title": "Sleeping Tumbleweeds",
@@ -343,6 +351,22 @@
             "artist": "Vespidia",
             "description": "Battle",
             "tags": ["Battle"]
+        },
+        {
+            "fileName": "Tea Party of Doom.ogg",
+            "coverFileName": "Generic_Album_Drab.png",
+            "title": "Tea Party of Doom",
+            "artist": "Vespidia",
+            "description": "Scarletta battle (phase 1)",
+            "tags": ["Battle", "Scarletta"]
+        },
+        {
+            "fileName": "Tea Party of Doom phase 2.ogg",
+            "coverFileName": "Generic_Album_Drab.png",
+            "title": "Tea Party of Doom (Phase 2)",
+            "artist": "Vespidia",
+            "description": "Scarletta battle (phase 2)",
+            "tags": ["Battle", "Scarletta"]
         },
         {
             "fileName": "tower of madness.ogg",

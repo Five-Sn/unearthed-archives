@@ -1,6 +1,41 @@
 {
     "works": [
         {
+            "fileName": "Christmas_Niktes.png",
+            "alt": "Two Christmas Niktes",
+            "artist": ["Scelo"],
+            "shareDate": 20261225,
+            "tags": ["color", "full", "full_body", "Nikte", "Nikté", "party_member", "pc", "player_character"]
+        },
+        {
+            "fileName": "Scarletta2.jpg",
+            "alt": "Scarletta full art",
+            "artist": ["Wasp"],
+            "shareDate": 20261213,
+            "tags": ["color", "enemy", "full", "full_body", "monster", "npc", "Scarletta"]
+        },
+        {
+            "fileName": "old_morgan.png",
+            "alt": "The first drawing of Morgan",
+            "artist": ["Wasp"],
+            "shareDate": 20261207,
+            "tags": ["1color", "full", "full_body", "monochrome", "Morgan", "Morgan_Amberson", "npc"]
+        },
+        {
+            "fileName": "red_vial_of_little_importance.png",
+            "alt": "The perfume bottle containing Scarletta",
+            "artist": ["Wasp"],
+            "shareDate": 20261206,
+            "tags": ["color", "npc", "Scarletta"]
+        },
+        {
+            "fileName": "IMG_3058.png",
+            "alt": "Symon does not wanna be here",
+            "artist": ["Nat"],
+            "shareDate": 20261206,
+            "tags": ["color", "full", "full_body", "no_mask", "party_member", "pc", "player_character", "Symon", "unmasked_Symon"]
+        },
+        {
             "fileName": "Charlene and Irene.png",
             "alt": "Charlene and Irene portrait",
             "artist": ["Scelo"],
@@ -19,21 +54,21 @@
             "alt": "AROS, Labroatory 11's security system",
             "artist": ["Wasp"],
             "shareDate": 20261101,
-            "tags": ["animated", "AROS", "azurite", "enemy", "full", "full_body", "monster"]
+            "tags": ["animated", "AROS", "azurite", "color", "enemy", "full", "full_body", "monster"]
         },
         {
             "fileName": "polluxcr.gif",
             "alt": "An azurite eye creature",
             "artist": ["Wasp"],
             "shareDate": 20261101,
-            "tags": ["animated", "azurite", "enemy", "full", "full_body", "monster", "pollux"]
+            "tags": ["animated", "azurite", "color", "enemy", "full", "full_body", "monster", "pollux"]
         },
         {
             "fileName": "castorcr.gif",
             "alt": "An azurite eye creature",
             "artist": ["Wasp"],
             "shareDate": 20261101,
-            "tags": ["animated", "azurite", "castor", "enemy", "full", "full_body", "monster"]
+            "tags": ["animated", "azurite", "castor", "color", "enemy", "full", "full_body", "monster"]
         },
         {
             "fileName": "original_scans_h26.jpg",
