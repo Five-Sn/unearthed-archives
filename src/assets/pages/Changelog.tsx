@@ -15,6 +15,25 @@ const Changelog = () => {
       <br />
       <Row>
         <Col>
+          <h2>◊ November 1, 2026</h2>
+          <p>
+            <b>Art:</b> I added the <i>AROS</i> and <i>azurite</i> tags for the
+            enemies we encountered in the azurite research lab. Huh? Why didn't
+            I add tags for Castor and Pollux?
+            <br />
+            uh...
+            <br />
+            um...
+            <br />
+            <br />
+            <b>Music:</b> Yep, added more azurite music.
+          </p>
+          <br />
+        </Col>
+      </Row>
+      <br />
+      <Row>
+        <Col>
           <h2>◊ October 31, 2026</h2>
           <p>
             <b>Happy Halloween! 🎃</b>

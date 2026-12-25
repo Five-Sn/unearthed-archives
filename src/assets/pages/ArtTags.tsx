@@ -116,6 +116,8 @@ const ArtTags = () => {
             <br />
             Plank
             <br />
+            Scarletta
+            <br />
             Tsubaki
             <br />
             Uridi
@@ -218,6 +220,10 @@ const ArtTags = () => {
             </b>
           </h2>
           <p>
+            AROS
+            <br />
+            azurite
+            <br />
             bear
             <br />
             black_pudding
@@ -225,6 +231,8 @@ const ArtTags = () => {
             bulette
             <br />
             Calypso
+            <br />
+            castor
             <br />
             crab
             <br />
@@ -255,6 +263,8 @@ const ArtTags = () => {
             nightwalker
             <br />
             Plank
+            <br />
+            pollux
             <br />
             rat
             <br />

@@ -25,6 +25,14 @@
             "tags": ["Area"]
         },
         {
+            "fileName": "AROS.mp3",
+            "coverFileName": "Generic_Album_Drab.png",
+            "title": "AROS",
+            "artist": "Vespidia",
+            "description": "AROS battle theme",
+            "tags": ["Battle", "Azurite"]
+        },
+        {
             "fileName": "babel.mp3",
             "coverFileName": "Generic_Album_Flesh.png",
             "title": "babel",
@@ -63,6 +71,14 @@
             "artist": "Vespidia",
             "description": "A fight broke out at the ball!",
             "tags": ["Battle", "Ball"]
+        },
+        {
+            "fileName": "diffraction.mp3",
+            "coverFileName": "Generic_Album_Drab.png",
+            "title": "diffraction",
+            "artist": "Vespidia",
+            "description": "Castor and Pollux battle",
+            "tags": ["Battle", "Azurite"]
         },
         {
             "fileName": "finding our footing.mp3",
@@ -233,6 +249,14 @@
             "tags": ["Character", "Momoko"]
         },
         {
+            "fileName": "musings.mp3",
+            "coverFileName": "Generic_Album_Drab.png",
+            "title": "musings",
+            "artist": "Vespidia",
+            "description": "Azurite information theme",
+            "tags": ["Azurite"]
+        },
+        {
             "fileName": "Nagas With Attitude.mp3",
             "coverFileName": "Elegy of the Underworld.png",
             "title": "Nagas With Attitude",
@@ -297,6 +321,14 @@
             "tags": ["Battle", "Boss"]
         },
         {
+            "fileName": "Skyclad Observatory.mp3",
+            "coverFileName": "Generic_Album_Drab.png",
+            "title": "Skyclad Observatory",
+            "artist": "Vespidia",
+            "description": "Magical tower / library",
+            "tags": ["Area"]
+        },
+        {
             "fileName": "Sleeping Tumbleweeds.ogg",
             "coverFileName": "",
             "title": "Sleeping Tumbleweeds",
@@ -319,6 +351,22 @@
             "artist": "Vespidia",
             "description": "Battle",
             "tags": ["Battle"]
+        },
+        {
+            "fileName": "Tea Party of Doom.ogg",
+            "coverFileName": "Generic_Album_Drab.png",
+            "title": "Tea Party of Doom",
+            "artist": "Vespidia",
+            "description": "Scarletta battle (phase 1)",
+            "tags": ["Battle", "Scarletta"]
+        },
+        {
+            "fileName": "Tea Party of Doom phase 2.ogg",
+            "coverFileName": "Generic_Album_Drab.png",
+            "title": "Tea Party of Doom (Phase 2)",
+            "artist": "Vespidia",
+            "description": "Scarletta battle (phase 2)",
+            "tags": ["Battle", "Scarletta"]
         },
         {
             "fileName": "tower of madness.ogg",
